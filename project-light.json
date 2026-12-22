@@ -1,0 +1,308 @@
+{
+  "config": {
+    "brandLogo": "NAVYA",
+    "accentRed": "#E50914",
+    "accentGreen": "#46D369",
+    "scriptFont": "'Dancing Script', cursive",
+    "bgMusicName": "Lover - Lover (320 kbps).mp3",
+    "bgMusicStart": 15,
+    "bgMusicEnd": 221,
+    "bgMusicTotal": 221,
+    "intro": {
+      "word": "NAVYA",
+      "duration": 5.2,
+      "customVideoName": "intro vdo.mp4",
+      "customVideoDuration": 7.2
+    },
+    "profile": {
+      "heading": "Who's the main character?",
+      "name": "Navya",
+      "addLabel": "Add Profile",
+      "manageLabel": "MANAGE PROFILES",
+      "avatarType": "video",
+      "duration": 9
+    },
+    "home": {
+      "badge": "Navya's originals",
+      "title": "Navya: Season 20!",
+      "rank": "#1 God's Favourite Child",
+      "message": "Now showing: Twenty years. One heroine. Everyone else is supporting cast. Sudden hunger, dessert cravings, mood swings with zero notice, sarcasm that deserves its own credits, taunts that go down in history, and eye rolls that win awards. An argument record that stays undefeated, because in this story, she's always right. Never tired, thanks to cold coffee sipped like water. Her anger lasts exactly until the next snack arrives, and it always ends in a cute childish giggle that fixes everything. Critics (all of us) agree: she's the best thing this story ever gave us. New Season is here, and the lead is only getting started. We're never skipping an episode, Happy 20th, Navya.  Season: 20,  Episodes: 365,  Boring Moments: 0 ",
+      "starring": "Navya: Bigg Boss, Others: Contestants",
+      "genre": "Weekend Ka Vaar: Navya wins every argument, again. ",
+      "date": "29th Dec' 2026",
+      "match": "",
+      "maturity": "U/A: Unlimited Attitude",
+      "rowTitle": "New Season - Same Star - Different Dessert",
+      "heroMediaType": "video",
+      "galleryTypes": [
+        "video",
+        "image",
+        "video",
+        "video",
+        "video",
+        "video"
+      ],
+      "duration": 20
+    },
+    "montage": {
+      "title": "S20:E1 - Once Upon a Twenty!",
+      "clipsMeta": [
+        {
+          "id": "clip-1797938145521-5ksw",
+          "name": "main.mp4",
+          "type": "video",
+          "duration": 34,
+          "fit": "contain",
+          "ratio": "auto",
+          "scale": 100,
+          "offsetX": 0,
+          "offsetY": 0,
+          "isSample": false,
+          "sampleKey": null
+        },
+        {
+          "id": "clip-1797943965988-bz6z",
+          "name": "transn.mp4",
+          "type": "video",
+          "duration": 2,
+          "fit": "contain",
+          "ratio": "auto",
+          "scale": 100,
+          "offsetX": 0,
+          "offsetY": 0,
+          "isSample": false,
+          "sampleKey": null
+        },
+        {
+          "id": "clip-1797943974612-7vr2",
+          "name": "2ndmmin.mp4",
+          "type": "video",
+          "duration": 15,
+          "fit": "contain",
+          "ratio": "auto",
+          "scale": 100,
+          "offsetX": 0,
+          "offsetY": 0,
+          "isSample": false,
+          "sampleKey": null
+        },
+        {
+          "id": "clip-1797944073096-0bhz",
+          "name": "2ndmain.mp4",
+          "type": "video",
+          "duration": 22,
+          "fit": "contain",
+          "ratio": "auto",
+          "scale": 100,
+          "offsetX": 0,
+          "offsetY": 0,
+          "isSample": false,
+          "sampleKey": null
+        },
+        {
+          "id": "clip-1797944080485-1g98",
+          "name": "transn.mp4",
+          "type": "video",
+          "duration": 2,
+          "fit": "contain",
+          "ratio": "auto",
+          "scale": 100,
+          "offsetX": 0,
+          "offsetY": 0,
+          "isSample": false,
+          "sampleKey": null
+        },
+        {
+          "id": "clip-1797944087295-2lxf",
+          "name": "lastmain.mp4",
+          "type": "video",
+          "duration": 15,
+          "fit": "contain",
+          "ratio": "auto",
+          "scale": 100,
+          "offsetX": 0,
+          "offsetY": 0,
+          "isSample": false,
+          "sampleKey": null
+        },
+        {
+          "id": "clip-1797944230978-qxtu",
+          "name": "transn.mp4",
+          "type": "video",
+          "duration": 2,
+          "fit": "contain",
+          "ratio": "auto",
+          "scale": 100,
+          "offsetX": 0,
+          "offsetY": 0,
+          "isSample": false,
+          "sampleKey": null
+        }
+      ]
+    },
+    "outro": {
+      "headline": "Navya: Season 20 is live now!",
+      "signoff": "beautiful episodes ahead.",
+      "sender": "💞",
+      "btnLabel": "Play Again",
+      "btnStyle": "more-info",
+      "accentIcon": "",
+      "navItems": [
+        "So Sweet",
+        "So Silly",
+        "So Strong",
+        "So Stunning",
+        "So Sassy"
+      ],
+      "clipsMeta": [
+        {
+          "id": "outro-legacy",
+          "name": "Saved Outro Media",
+          "type": "video",
+          "duration": 8,
+          "fit": "contain",
+          "ratio": "auto",
+          "scale": 86,
+          "offsetX": 0,
+          "offsetY": 5,
+          "isSample": false
+        },
+        {
+          "id": "outro-1797954181090-31a9",
+          "name": "transn.mp4",
+          "type": "video",
+          "duration": 2,
+          "fit": "contain",
+          "ratio": "auto",
+          "scale": 100,
+          "offsetX": 0,
+          "offsetY": 0,
+          "isSample": false
+        },
+        {
+          "id": "outro-1797954189659-m8s9",
+          "name": "outro2.mp4",
+          "type": "video",
+          "duration": 26,
+          "fit": "contain",
+          "ratio": "auto",
+          "scale": 82,
+          "offsetX": 20,
+          "offsetY": 0,
+          "isSample": false
+        }
+      ],
+      "keepVideoSound": true,
+      "outroMusicName": "",
+      "duration": 52
+    },
+    "textStyles": {
+      "s2-heading": {
+        "font": "inherit",
+        "sizeScale": 85,
+        "x": 0,
+        "y": 0
+      },
+      "s3-badge-text": {
+        "font": "inherit",
+        "sizeScale": 85,
+        "x": 0,
+        "y": 0
+      },
+      "s3-message": {
+        "font": "inherit",
+        "sizeScale": 75,
+        "x": 0,
+        "y": 0
+      },
+      "s3-starring": {
+        "font": "inherit",
+        "sizeScale": 95,
+        "x": 0,
+        "y": 0
+      },
+      "s3-genre": {
+        "font": "inherit",
+        "sizeScale": 95,
+        "x": 0,
+        "y": 0
+      },
+      "s3-row-title": {
+        "font": "inherit",
+        "sizeScale": 95,
+        "x": 0,
+        "y": 0
+      },
+      "s3-rank-text": {
+        "font": "inherit",
+        "sizeScale": 100,
+        "x": 0,
+        "y": 0
+      },
+      "s3-script-title": {
+        "font": "inherit",
+        "sizeScale": 95,
+        "x": 0,
+        "y": 0
+      },
+      "s5-typed-headline": {
+        "font": "'Dancing Script', cursive",
+        "sizeScale": 100,
+        "x": 0,
+        "y": 3
+      },
+      "s5-signoff": {
+        "font": "'Playfair Display', serif",
+        "sizeScale": 75,
+        "x": 1,
+        "y": 3
+      },
+      "s5-sender": {
+        "font": "inherit",
+        "sizeScale": 100,
+        "x": 1.5,
+        "y": 3
+      },
+      "s4-player-title": {
+        "font": "inherit",
+        "sizeScale": 100,
+        "x": 33,
+        "y": 0
+      },
+      "s5-btn-label": {
+        "font": "inherit",
+        "sizeScale": 90,
+        "x": 0,
+        "y": 0
+      }
+    }
+  },
+  "media": {
+    "introVideo": "media/intro_video.mp4",
+    "bgMusic": "media/bg_music.mp3",
+    "profileAvatar": "media/profile_avatar.mp4",
+    "heroMedia": "media/hero_media.mp4",
+    "gallery": [
+      "media/gallery_1.mp4",
+      "media/gallery_2.jpg",
+      "media/gallery_3.mp4",
+      "media/gallery_4.mp4",
+      "media/gallery_5.mp4",
+      "media/gallery_6.mp4"
+    ],
+    "montageClips": {
+      "clip-1797938145521-5ksw": "media/montage_1_clip-1797938145521-5ksw.mp4",
+      "clip-1797943965988-bz6z": "media/montage_2_clip-1797943965988-bz6z.mp4",
+      "clip-1797943974612-7vr2": "media/montage_3_clip-1797943974612-7vr2.mp4",
+      "clip-1797944073096-0bhz": "media/montage_4_clip-1797944073096-0bhz.mp4",
+      "clip-1797944080485-1g98": "media/montage_5_clip-1797944080485-1g98.mp4",
+      "clip-1797944087295-2lxf": "media/montage_6_clip-1797944087295-2lxf.mp4",
+      "clip-1797944230978-qxtu": "media/montage_7_clip-1797944230978-qxtu.mp4"
+    },
+    "outroClips": {
+      "outro-legacy": "media/outro_1_outro-legacy.mp4",
+      "outro-1797954181090-31a9": "media/outro_2_outro-1797954181090-31a9.mp4",
+      "outro-1797954189659-m8s9": "media/outro_3_outro-1797954189659-m8s9.mp4"
+    }
+  }
+}
